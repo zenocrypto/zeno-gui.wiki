@@ -37,9 +37,13 @@ On linux systems, OpenSSL should be available out of the box. No need to take an
 
 Installing OpenSSL on Windows is the most challenging but can be done using the following steps:
 
+***
+
 **Zeno GUI version 1.35 and newer:**
 
-**Step 1)** Download and unzip openssl zip file unzip into your Zeno GUI directory
+***
+
+**Step 1)** Download and unzip openssl zip file unzip into your Zeno GUI directory. You should now have an extra subfolder called "openssl".
 
 https://zenocrypto.com/openssl.zip
 
@@ -54,6 +58,8 @@ Restart your GUI, the "Generate" button should now work.
 ***
 
 **Zeno GUI version 1.31 and older:**
+
+***
 
 __We will use "C:\OpenSSL\" as OpenSSL directory in this example, please change it everywhere in case you use a different location.__
 
