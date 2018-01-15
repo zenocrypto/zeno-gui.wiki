@@ -53,7 +53,9 @@ The GUI needs to know where to locate the OpenSSL configuration file. This can b
 
 Add a new variable by the name **OPENSSL_CONF** and set the value to **ZenoGUI\openssl\openssl.cfg**. Please change "ZenoGUI" to the location you've installed Zeno GUI.
 
-Restart your GUI, the "Generate" button should now work.
+**Step 3)** Restart your GUI, the "Generate" button should now work.
+
+![Environment variables](https://zenocrypto.com//img/wiki/environmentvars.jpg)
 
 ***
 
@@ -88,9 +90,9 @@ Method #2) Simply add a new entry pointing to your OpenSSL directory.
 
 Next, a second environment variable needs to be configured so that OpenSSL can find it's configuration file. Add a new variable by the name **OPENSSL_CONF** and set the value to **C:\OpenSSL\openssl.cfg**
 
-![Environment variables](https://zenocrypto.com//img/wiki/environmentvars.jpg)
+**Step 4)** Restart your GUI, the "Generate" button should now work.
 
-Restart your GUI, the "Generate" button should now work.
+![Environment variables](https://zenocrypto.com//img/wiki/environmentvars.jpg)
 
 ***
 
