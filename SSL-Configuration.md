@@ -39,7 +39,7 @@ Installing OpenSSL on Windows is the most challenging but can be done using the 
 
 **Zeno GUI version 1.35 and newer:**
 
-**Step 1)** Download and unzip openssl zip file from ZenoCrypto and unzip into your Zeno GUI directory
+**Step 1)** Download and unzip openssl zip file unzip into your Zeno GUI directory
 
 https://zenocrypto.com/openssl.zip
 
