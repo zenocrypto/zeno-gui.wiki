@@ -47,8 +47,11 @@ https://zenocrypto.com/openssl.zip
 
 The GUI needs to know where to locate the OpenSSL configuration file. This can be specified using the environment variable **OPENSSL_CONF**. In order to add this variable, please locate the configuration window shown in the screenshot below. You can access it by opening an explorer window, then right-clicking on "This PC" or "Computer" and finally, clicking "Properties".
 
+Add a new variable by the name **OPENSSL_CONF** and set the value to **ZenoGUI\openssl\openssl.cfg**. Please change "ZenoGUI" to the location you've installed Zeno GUI.
 
+Restart your GUI, the "Generate" button should now work.
 
+***
 
 **Zeno GUI version 1.31 and older:**
 
