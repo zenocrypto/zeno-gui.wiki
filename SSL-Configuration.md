@@ -37,6 +37,21 @@ On linux systems, OpenSSL should be available out of the box. No need to take an
 
 Installing OpenSSL on Windows is the most challenging but can be done using the following steps:
 
+**Zeno GUI version 1.35 and newer:**
+
+**Step 1)** Download and unzip openssl zip file from ZenoCrypto and unzip into your Zeno GUI directory
+
+https://zenocrypto.com/openssl.zip
+
+**Step 2)** Add system environment variable
+
+The GUI needs to know where to locate the OpenSSL configuration file. This can be specified using the environment variable **OPENSSL_CONF**. In order to add this variable, please locate the configuration window shown in the screenshot below. You can access it by opening an explorer window, then right-clicking on "This PC" or "Computer" and finally, clicking "Properties".
+
+
+
+
+**Zeno GUI version 1.31 and older:**
+
 __We will use "C:\OpenSSL\" as OpenSSL directory in this example, please change it everywhere in case you use a different location.__
 
 
